@@ -1,0 +1,18 @@
+{
+  "name": "N-Fit Tracker",
+  "short_name": "N-Fit",
+  "description": "Your ultimate personal fitness tracker.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%2360a5fa' d='M432 224h-16v-32c0-8.8-7.2-16-16-16H112c-8.8 0-16 7.2-16 16v32H80c-26.5 0-48 21.5-48 48v64c0 26.5 21.5 48 48 48h16v32c0 8.8 7.2 16 16 16h288c8.8 0 16-7.2 16-16v-32h16c26.5 0 48-21.5 48-48v-64c0-26.5-21.5-48-48-48z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
